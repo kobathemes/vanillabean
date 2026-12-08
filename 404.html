@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Vanilla Bean</title>
+<meta name="description" content="Vanilla Bean is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+<style>
+.nf{display:flex;flex-direction:column;align-items:center;gap:1.5rem;padding-bottom:3rem;text-align:center}
+.nf__search{display:flex;gap:.75rem;width:100%;max-width:560px;align-items:stretch}
+.nf__search .field{flex:1}
+.nf__search input{width:100%}
+.nf__links{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin:0}
+.nf__popular{padding-bottom:4rem}
+.nf__popular h2{text-align:center;margin-bottom:1.5rem}
+@media (max-width:560px){.nf__search{flex-direction:column}}
+</style>
+</head>
+<body class="page-contact">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">5 bakes that are hard to mess up</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Vanilla Bean home">Vanilla Bean</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Cookies</a></li>
+            <li><a href="recipes.html?cat=mains">Bread</a></li>
+            <li><a href="recipes.html?cat=baking">Brownies &amp; Bars</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Cakes</a></li>
+        <li><a href="recipes.html?cat=desserts">Pies &amp; Tarts</a></li>
+        <li><a href="recipes.html?cat=drinks">Cupcakes</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__label">
+  <a class="brand__logo" href="/">Vanilla Bean</a>
+  <p class="brand__tag">you can totally bake that</p>
+  <span class="seal" aria-hidden="true"><span>proud<br>bakers<br>club</span></span>
+</div>
+</div>
+
+<main id="main">
+
+  <header class="page-head container">
+    <p class="eyebrow">Error 404</p>
+    <h1>This page <em>didn't rise</em></h1>
+    <p class="lede">Even good dough has off days. The link may be old, or the address has a typo. Search for a recipe, or start from one of the favourites below.</p>
+  </header>
+
+  <section class="container nf">
+    <form class="nf__search" role="search" action="recipes.html" method="get">
+      <label class="field field--search">
+        <span class="sr-only">Search recipes</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input name="q" type="search" placeholder="search recipes" autocomplete="off">
+      </label>
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <p class="nf__links">
+      <a class="btn" href="/">Back to the homepage</a>
+      <a class="btn btn--ghost" href="recipes.html">Browse all recipes</a>
+    </p>
+  </section>
+
+  <section class="container nf__popular" aria-labelledby="nfPopular">
+    <h2 id="nfPopular" class="eyebrow">Popular right now</h2>
+    <div class="grid grid--4">
+<article class="card" data-cat="breakfast" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1634188023593-ea1de05034c7?auto=format&fit=crop&w=800&h=1000&q=75" alt="Soft sugar cookies with rainbow sprinkles" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span></a>
+  <p class="card__cat">Cookies</p>
+  <h3><a href="recipe.html">Soft Sugar Cookies with Sprinkles</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(128)</span></p>
+</article>
+<article class="card" data-cat="lunch" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1719077518187-5ef57f147227?auto=format&fit=crop&w=800&h=1000&q=75" alt="Small cheesecakes in glasses" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span></a>
+  <p class="card__cat">Cakes</p>
+  <h3><a href="recipe.html">No-Bake Mini Cheesecakes</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(96)</span></p>
+</article>
+<article class="card" data-cat="mains" data-time="35">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1783374950121-4e58b6b7a839?auto=format&fit=crop&w=800&h=1000&q=75" alt="Iced blueberry scones on a cooling rack" width="800" height="1000" loading="lazy"><span class="card__time">35 min</span></a>
+  <p class="card__cat">Bread</p>
+  <h3><a href="recipe.html">Cheddar and Chive Scones</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(214)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?auto=format&fit=crop&w=800&h=1000&q=75" alt="Stacked fudgy brownie squares" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span></a>
+  <p class="card__cat">Brownies &amp; Bars</p>
+  <h3><a href="recipe.html">Fudgy Brown Butter Brownies</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 5.0 out of 5">★★★★★</span> 5.0 <span class="muted">(302)</span></p>
+</article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Vanilla Bean</a>
+      <p>You can totally bake that. Every recipe is tested in a small home kitchen and written so your first try works.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">Bread</a></li><li><a href="recipes.html?cat=lunch">Cakes</a></li><li><a href="recipes.html?cat=desserts">Pies &amp; Tarts</a></li><li><a href="recipes.html?cat=drinks">Cupcakes</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Vanilla Bean. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
